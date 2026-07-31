@@ -12,7 +12,6 @@ The changes we made:
 - Replaced `option go_package = "github.com/tronprotocol/grpc-gateway/api";` by `option go_package = "github.com/streamingfast/tron-protocol/pb/api;pbtronapi";`.
 - Replaced `option go_package = "github.com/tronprotocol/grpc-gateway/core";` by `option go_package = "github.com/streamingfast/tron-protocol/pb/core;pbtron";`.
 - Moved `core/contract/*.proto` into `core/` directly to avoid Go import cycles (and adjusted Proto `import` directives).
-- Removed empty `core/tron/*.proto` files.
 - Generated and commit Go bindings at [pb](./pb/).
 
 Check the [original README.md file](https://github.com/tronprotocol/protocol#protocol-) for details about the project
